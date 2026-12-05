@@ -1,10 +1,17 @@
-import os
+import requests
 from dotenv import load_dotenv
+import os
 
+# Load environment variables
 load_dotenv()
 
-api_key = os.environ.get("API_KEY")
-database_url = os.environ.get("DATABASE_URL")
-debug = os.environ.get("DEBUG", "False") == "True"
+# Test the setup
+print("✅ Packages imported successfully!")
 
-print(api_key, database_url, debug)
+# Test environment variable
+api_key = os.environ.get("API_KEY", "not-set")
+print(f"✅ API_KEY: {api_key}")
+
+# Test requests
+response = requests.get("https://api.github.com")
+print(f"✅ GitHub API status: {response.status_code}")
