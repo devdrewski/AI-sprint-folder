@@ -11,7 +11,7 @@
 
 ## 1. Goal
 
-Become a credible candidate for an **AI engineering internship** by shipping three documented, tested and evaluated AI projects, and by keeping a daily public record of the work.
+Become a credible candidate for an **AI engineering junior role** by shipping three documented, tested and evaluated AI projects, and by keeping a daily public record of the work.
 
 | Target skill | Where it is proven |
 |---|---|
