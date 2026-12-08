@@ -1,0 +1,38 @@
+. Agents — Building AI that can perform tasks
+Visit the Agents documentation.
+
+This is where things become interesting.
+
+Let's compare two applications.
+
+Application A: Normal chatbot
+
+A user asks:
+
+"Find the flood-prone areas in Abuja."
+
+The application sends the question to an AI model.
+
+The model generates an answer based on the information available to it.
+
+Application B: AI agent
+
+A user asks the same question.
+
+The AI agent could:
+1. Understand the user's request.
+2. Search for available flood-risk datasets.
+3. Call a GIS analysis tool.
+4. Retrieve the results.
+5. Analyse the findings.
+6. Present the results to the user.
+The difference is that the second application can work through multiple steps and use tools to accomplish a task.
+
+An agent is not necessarily a completely different AI model.
+
+It is a system built around an AI model, instructions, tools and rules that allow it to perform tasks.
+Two things you'll encounter
+The documentation also introduces two important approaches:
+- Agents API: Provides OpenAI's hosted environment for building and running agents.
+- Agents SDK: A Python and TypeScript toolkit for building agent workflows in your own application.
+You don't need to master both immediately.

@@ -149,6 +149,7 @@ settings.
 -   **What I still need to practise:** Explaining the full
     frontend-to-backend-to-AI-provider request flow independently.
 
-## Post link
+## Inside AI
 
-Not posted today.
+
+## 
