@@ -57,13 +57,13 @@ Become a credible candidate for an **AI engineering internship** by shipping thr
 ### Area B: Developer workflow
 | Topic | Status |
 |---|---|
-| Git: add, commit, push, pull, clone, branches | In progress |
-| GitHub authentication with the GitHub CLI | In progress |
-| `.gitignore` and repository hygiene | In progress |
-| Secrets with `.env` and `.env.example` | In progress |
-| uv for environments and dependencies | In progress |
-| Ruff for formatting and linting | In progress |
-| Conventional, imperative commit messages | In progress |
+| Git: add, commit, push, pull, clone, branches | Done (course) |
+| GitHub authentication with the GitHub CLI | Done (course) |
+| `.gitignore` and repository hygiene | Done (course) |
+| Secrets with `.env` and `.env.example` | Done (course) |
+| uv for environments and dependencies | Done (course) |
+| Ruff for formatting and linting | Done (course) |
+| Conventional, imperative commit messages | Done (course) |
 
 ### Area C: LLM foundations (Phase 1)
 | Topic | Status |
