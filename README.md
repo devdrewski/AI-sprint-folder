@@ -153,7 +153,7 @@ Every seventh day is a review day with a weekly recap. Sundays are light days: o
 
 ---
 
-## 5. Planned stack
+## 5. Planned stack 
 
 Confirmed per project before building. Free tiers and local models are used wherever possible.
 
