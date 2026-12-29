@@ -1,0 +1,7 @@
+Nile Fresh Foods (a made-up company for practice)
+
+Delivery: We deliver Monday to Saturday, between 8am and 6pm.
+Delivery fee: Orders of 15,000 naira or more are delivered free. Smaller orders pay a delivery fee of 1,500 naira.
+Returns: Fresh produce can be returned within 2 days of delivery. Packaged goods can be returned within 14 days of delivery.
+Refunds: Approved refunds are sent to the original payment method within 5 working days.
+Support: Email support@nilefresh.example. Support is open 9am to 5pm, Monday to Friday.

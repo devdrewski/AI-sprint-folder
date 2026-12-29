@@ -1,0 +1,12 @@
+1. Get a key: Google AI Studio > Get API key. Keep it private. Never paste it in chat.
+2. Check the current model name in AI Studio and put it in .env as LLM_MODEL.
+3. Unzip, then copy the folder into your repo:
+     cp -rn ~/kit5/trainingareas/. ~/AI-sprint-folder/trainingareas/
+4. cd ~/AI-sprint-folder/trainingareas/llmfoundations/day05_temperature
+     uv init --bare
+     uv add google-genai python-dotenv
+     cp .env.example .env     (then edit .env)
+     uv run python temperature_experiment.py
+5. git status   <- .env must NOT be listed
+6. git add . && git commit -m "Add temperature experiment with grounded Q&A"
+   git push
