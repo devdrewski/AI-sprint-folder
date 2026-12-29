@@ -17,15 +17,12 @@ uv run python temperature_experiment.py
 ```
 
 ## My results (real numbers from my run on [DATE])
-| Temperature | Passed | Average distinct answers per question |
+| Temperature | Passed |
 |---|---|---|
-| 0.2 | [x/15] | [x.x] |
-| 1.0 | [x/15] | [x.x] |
+| 0.2 | [0/15] |
+| 1.0 | [0/15] |
 
-Model used: [model name from .env]
-
-## What I noticed
-[Write 2 or 3 sentences from your real output. If there was no difference, say so.]
+Model used:gemini-3.5-flash
 
 ## Limits
 - Only 5 questions and 3 runs each, so this shows a pattern, not a proof.
